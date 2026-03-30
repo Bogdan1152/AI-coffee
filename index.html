@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кав'ярня "AI Coffee"</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdfaf6;
+            color: #4a3b32;
+            text-align: center;
+        }
+        header {
+            /* Фонове зображення завантажене з Unsplash */
+            background: linear-gradient(rgba(74, 59, 50, 0.8), rgba(74, 59, 50, 0.8)), url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1500&q=80') center/cover;
+            color: white;
+            padding: 120px 20px;
+        }
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+        }
+        p.subtitle {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+        .btn {
+            background-color: #d4a373;
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            font-size: 1.1em;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .btn:hover {
+            background-color: #c08e5d;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 60px 20px;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            width: 250px;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AI Coffee</h1>
+        <p class="subtitle">Найкраща кава, згенерована з любов'ю комп'ютером</p>
+        <a href="#" class="btn" onclick="alert('ШІ каже: Ваше замовлення прийнято! ☕')">Замовити каву</a>
+    </header>
+
+    <div class="features">
+        <div class="card">
+            <h3 style="font-size:2em; margin:0">☕</h3>
+            <h3>Свіже обсмаження</h3>
+            <p>Використовуємо лише відбірні зерна 100% арабіки.</p>
+        </div>
+        <div class="card">
+            <h3 style="font-size:2em; margin:0">🥐</h3>
+            <h3>Смачні десерти</h3>
+            <p>Свіжа випічка кожного ранку до вашого напою.</p>
+        </div>
+        <div class="card">
+            <h3 style="font-size:2em; margin:0">⚡</h3>
+            <h3>Швидкий сервіс</h3>
+            <p>Готуємо так само швидко, як працює штучний інтелект.</p>
+        </div>
+    </div>
+
+</body>
+</html>
